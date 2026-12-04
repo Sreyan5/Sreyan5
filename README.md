@@ -9,25 +9,26 @@
 <!-- ═══════════════════════ CONNECT & ROLE BAR ═══════════════════════ -->
 <div align="center">
   <a href="https://sreyan.pages.dev/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-sreyan.pages.dev-E6B450?style=for-the-badge&logo=googlechrome&logoColor=F2F4F8&labelColor=14171D" alt="Portfolio" />
-  </a>
+    <img src="./assets/badge-portfolio.svg" alt="Portfolio: sreyan.pages.dev" height="42" />
+  </a>&nbsp;
   <a href="https://in.linkedin.com/in/sreyan-mandal" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Sreyan_Mandal-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0VCRTdFNCI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D&labelColor=14171D" alt="LinkedIn" />
-  </a>
+    <img src="./assets/badge-linkedin.svg" alt="LinkedIn: in/sreyan-mandal" height="42" />
+  </a>&nbsp;
   <a href="https://www.instagram.com/_sreyan_05" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-%40__sreyan__05-E4405F?style=for-the-badge&logo=instagram&logoColor=F2F4F8&labelColor=14171D" alt="Instagram" />
-  </a>
+    <img src="./assets/badge-instagram.svg" alt="Instagram: @_sreyan_05" height="42" />
+  </a>&nbsp;
   <a href="mailto:sreyanmandal.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-sreyanmandal.dev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=F2F4F8&labelColor=14171D" alt="Email" />
+    <img src="./assets/badge-email.svg" alt="Email: sreyanmandal.dev@gmail.com" height="42" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Sreyan5&color=8957E5&style=for-the-badge&label=VIEWS&labelColor=14171D" alt="Profile Views" />
 </div>
 
+<br/>
+
 <div align="center">
-  <img src="https://img.shields.io/badge/Founder-NexHire-E6B450?style=flat-square&labelColor=14171D" alt="Founder at NexHire" />
-  <img src="https://img.shields.io/badge/Google_Student_Ambassador-GSA-4285F4?style=flat-square&logo=googlegemini&logoColor=F2F4F8&labelColor=14171D" alt="Google Student Ambassador" />
-  <img src="https://img.shields.io/badge/GDG_on_Campus-BBIT_Core_Dev-0F9D58?style=flat-square&logo=google&logoColor=F2F4F8&labelColor=14171D" alt="GDG on Campus BBIT" />
-  <img src="https://img.shields.io/badge/Ex--Video_Editor-Kuku_FM-F4511E?style=flat-square&labelColor=14171D" alt="Former Video Editor at Kuku FM" />
+  <img src="./assets/role-nexhire.svg" alt="Founder at NexHire" height="32" />&nbsp;
+  <img src="./assets/role-gsa.svg" alt="Google Student Ambassador" height="32" />&nbsp;
+  <img src="./assets/role-gdg.svg" alt="GDG on Campus BBIT" height="32" />&nbsp;
+  <img src="./assets/role-kukufm.svg" alt="Former Video Editor at Kuku FM" height="32" />
 </div>
 
 <br/>

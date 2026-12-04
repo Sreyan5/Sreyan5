@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="42" viewBox="0 0 196 42" fill="none">
+  <rect x="0.75" y="0.75" width="194.5" height="40.5" rx="10" fill="#12151B" stroke="#2D333F" stroke-width="1.2"/>
+  <circle cx="22" cy="21" r="10.5" fill="#1D232E" stroke="#E6B450" stroke-width="1.6"/>
+  <ellipse cx="22" cy="21" rx="4.5" ry="10.5" stroke="#E6B450" stroke-width="1.4"/>
+  <line x1="11.5" y1="21" x2="32.5" y2="21" stroke="#E6B450" stroke-width="1.4"/>
+  <text x="41" y="25.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#F2F4F8">sreyan.pages.dev</text>
+  <text x="171" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#E6B450">↗</text>
+</svg>
