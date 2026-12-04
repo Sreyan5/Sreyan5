@@ -9,25 +9,25 @@
 <!-- ═══════════════════════ CONNECT & ROLE BAR ═══════════════════════ -->
 <div align="center">
   <a href="https://sreyan.pages.dev/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-sreyan.pages.dev-7BA276?style=for-the-badge&logo=googlechrome&logoColor=EBE7E4&labelColor=141915" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-sreyan.pages.dev-E6B450?style=for-the-badge&logo=googlechrome&logoColor=F2F4F8&labelColor=14171D" alt="Portfolio" />
   </a>
   <a href="https://in.linkedin.com/in/sreyan-mandal" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Sreyan_Mandal-141915?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0VCRTdFNCI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D&labelColor=7BA276" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Sreyan_Mandal-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0VCRTdFNCI%2BPHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4%3D&labelColor=14171D" alt="LinkedIn" />
   </a>
   <a href="https://www.instagram.com/_sreyan_05" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-%40__sreyan__05-141915?style=for-the-badge&logo=instagram&logoColor=EBE7E4&labelColor=252D27" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-%40__sreyan__05-E4405F?style=for-the-badge&logo=instagram&logoColor=F2F4F8&labelColor=14171D" alt="Instagram" />
   </a>
   <a href="mailto:sreyanmandal.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Email-sreyanmandal.dev%40gmail.com-141915?style=for-the-badge&logo=gmail&logoColor=EBE7E4&labelColor=252D27" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-sreyanmandal.dev%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=F2F4F8&labelColor=14171D" alt="Email" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Sreyan5&color=7BA276&style=for-the-badge&label=VIEWS&labelColor=141915" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Sreyan5&color=8957E5&style=for-the-badge&label=VIEWS&labelColor=14171D" alt="Profile Views" />
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Founder-NexHire-7BA276?style=flat-square&labelColor=141915" alt="Founder at NexHire" />
-  <img src="https://img.shields.io/badge/Google_Student_Ambassador-GSA-141915?style=flat-square&logo=googlegemini&logoColor=7BA276&labelColor=0D0D0D" alt="Google Student Ambassador" />
-  <img src="https://img.shields.io/badge/GDG_on_Campus-BBIT_Core_Dev-141915?style=flat-square&logo=google&logoColor=7BA276&labelColor=0D0D0D" alt="GDG on Campus BBIT" />
-  <img src="https://img.shields.io/badge/Ex--Video_Editor-Kuku_FM-141915?style=flat-square&labelColor=0D0D0D" alt="Former Video Editor at Kuku FM" />
+  <img src="https://img.shields.io/badge/Founder-NexHire-E6B450?style=flat-square&labelColor=14171D" alt="Founder at NexHire" />
+  <img src="https://img.shields.io/badge/Google_Student_Ambassador-GSA-4285F4?style=flat-square&logo=googlegemini&logoColor=F2F4F8&labelColor=14171D" alt="Google Student Ambassador" />
+  <img src="https://img.shields.io/badge/GDG_on_Campus-BBIT_Core_Dev-0F9D58?style=flat-square&logo=google&logoColor=F2F4F8&labelColor=14171D" alt="GDG on Campus BBIT" />
+  <img src="https://img.shields.io/badge/Ex--Video_Editor-Kuku_FM-F4511E?style=flat-square&labelColor=14171D" alt="Former Video Editor at Kuku FM" />
 </div>
 
 <br/>
@@ -134,12 +134,12 @@
 
 <div align="center">
   <b>Workspace &amp; Ecosystem</b><br/><br/>
-  <img src="https://img.shields.io/badge/VS_Code-141915?style=for-the-badge&labelColor=252D27" alt="VS Code" />
-  <img src="https://img.shields.io/badge/Figma-141915?style=for-the-badge&logo=figma&logoColor=EBE7E4&labelColor=252D27" alt="Figma" />
-  <img src="https://img.shields.io/badge/Premiere_Pro-141915?style=for-the-badge&labelColor=252D27" alt="Adobe Premiere Pro" />
-  <img src="https://img.shields.io/badge/Gemini_AI-141915?style=for-the-badge&logo=googlegemini&logoColor=7BA276&labelColor=252D27" alt="Gemini AI" />
-  <img src="https://img.shields.io/badge/Cloudflare_Pages-141915?style=for-the-badge&logo=cloudflare&logoColor=EBE7E4&labelColor=252D27" alt="Cloudflare Pages" />
-  <img src="https://img.shields.io/badge/Git_%26_GitHub-141915?style=for-the-badge&logo=github&logoColor=EBE7E4&labelColor=252D27" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&labelColor=14171D" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=F2F4F8&labelColor=14171D" alt="Figma" />
+  <img src="https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&labelColor=14171D" alt="Adobe Premiere Pro" />
+  <img src="https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=F2F4F8&labelColor=14171D" alt="Gemini AI" />
+  <img src="https://img.shields.io/badge/Cloudflare_Pages-F38020?style=for-the-badge&logo=cloudflare&logoColor=F2F4F8&labelColor=14171D" alt="Cloudflare Pages" />
+  <img src="https://img.shields.io/badge/Git_%26_GitHub-24292E?style=for-the-badge&logo=github&logoColor=F2F4F8&labelColor=14171D" alt="GitHub" />
 </div>
 
 <br/>
@@ -179,28 +179,28 @@
     <td width="50%" valign="top">
       <h4>🚀 <a href="https://sreyan.pages.dev/" target="_blank">NexHire</a> &nbsp;<sup><code>FOUNDER</code></sup></h4>
       <p>Career intelligence and recruitment insights platform built to empower students across Indian engineering colleges with clear placement data.</p>
-      <img src="https://img.shields.io/badge/Product-Career_Platform-7BA276?style=flat-square&labelColor=141915" alt="NexHire" />
-      <img src="https://img.shields.io/badge/Role-Founder_%26_Builder-141915?style=flat-square&labelColor=0D0D0D" alt="Founder" />
+      <img src="https://img.shields.io/badge/Product-Career_Platform-E6B450?style=flat-square&labelColor=14171D" alt="NexHire" />
+      <img src="https://img.shields.io/badge/Role-Founder_%26_Builder-1E232B?style=flat-square&labelColor=0A0B0D" alt="Founder" />
     </td>
     <td width="50%" valign="top">
       <h4>🎮 <a href="https://sreyan.pages.dev/" target="_blank">Neon Break 3D</a> &nbsp;<sup><code>FULL-STACK GAME</code></sup></h4>
       <p>Full-stack 3D extruded arcade brick-breaker featuring multi-stage campaigns, Plasma Lasers, Fireballs, TNT chains, boss fights, synthetic SFX &amp; live leaderboard.</p>
-      <img src="https://img.shields.io/badge/Experience-3D_Interactive-7BA276?style=flat-square&labelColor=141915" alt="Neon Break 3D" />
-      <img src="https://img.shields.io/badge/Feature-Live_Leaderboard-141915?style=flat-square&labelColor=0D0D0D" alt="Live Leaderboard" />
+      <img src="https://img.shields.io/badge/Experience-3D_Interactive-58A6FF?style=flat-square&labelColor=14171D" alt="Neon Break 3D" />
+      <img src="https://img.shields.io/badge/Feature-Live_Leaderboard-1E232B?style=flat-square&labelColor=0A0B0D" alt="Live Leaderboard" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>🎨 <a href="https://sreyan.pages.dev/" target="_blank">Sundown Studio</a> &nbsp;<sup><code>EDITORIAL WEB</code></sup></h4>
       <p>Multi-disciplinary editorial web experience built around expressive spatial typography, dynamic lighting effects, and smooth hover-reveal project imagery.</p>
-      <img src="https://img.shields.io/badge/Design-Spatial_UI%2FUX-7BA276?style=flat-square&labelColor=141915" alt="Sundown Studio" />
-      <img src="https://img.shields.io/badge/Craft-Motion_%26_Typography-141915?style=flat-square&labelColor=0D0D0D" alt="Typography" />
+      <img src="https://img.shields.io/badge/Design-Spatial_UI%2FUX-A371F7?style=flat-square&labelColor=14171D" alt="Sundown Studio" />
+      <img src="https://img.shields.io/badge/Craft-Motion_%26_Typography-1E232B?style=flat-square&labelColor=0A0B0D" alt="Typography" />
     </td>
     <td width="50%" valign="top">
       <h4>🎬 <a href="https://sreyan.pages.dev/" target="_blank">Kinetic &amp; Motion Reels</a> &nbsp;<sup><code>VIDEO PRODUCTION</code></sup></h4>
       <p>High-retention motion visualizers, typography effects, and rhythm-matched cuts including <i>Apex Kinetic Reel</i> &amp; <i>Neon Drifter Tokyo</i>, alongside production edits for Kuku FM.</p>
-      <img src="https://img.shields.io/badge/Suite-Premiere_Pro-7BA276?style=flat-square&labelColor=141915" alt="Premiere Pro" />
-      <img src="https://img.shields.io/badge/Style-Kinetic_Storytelling-141915?style=flat-square&labelColor=0D0D0D" alt="Motion Storytelling" />
+      <img src="https://img.shields.io/badge/Suite-Premiere_Pro-F7768E?style=flat-square&labelColor=14171D" alt="Premiere Pro" />
+      <img src="https://img.shields.io/badge/Style-Kinetic_Storytelling-1E232B?style=flat-square&labelColor=0A0B0D" alt="Motion Storytelling" />
     </td>
   </tr>
 </table>
@@ -217,7 +217,7 @@
 <h3>◈ GitHub Telemetry &amp; Activity</h3>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Sreyan5&background=0D0D0D&border=252D27&stroke=252D27&ring=7BA276&fire=7BA276&currStreakLabel=EBE7E4&sideLabels=B8C2BA&currStreakNum=EBE7E4&sideNums=EBE7E4&dates=8A968D&border_radius=12" alt="Sreyan5 Contribution Streak" />
+  <img src="https://streak-stats.demolab.com/?user=Sreyan5&background=0A0B0D&border=262B33&stroke=262B33&ring=E6B450&fire=E6B450&currStreakLabel=F2F4F8&sideLabels=C9D1D9&currStreakNum=F2F4F8&sideNums=F2F4F8&dates=58A6FF&border_radius=12" alt="Sreyan5 Contribution Streak" />
 </div>
 
 <!--
@@ -263,10 +263,10 @@
 <h3>◈ Downtime &amp; Creative Fuel</h3>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Spotify-141915?style=for-the-badge&logo=spotify&logoColor=7BA276&labelColor=252D27" alt="Spotify" />
-  <img src="https://img.shields.io/badge/YouTube-141915?style=for-the-badge&logo=youtube&logoColor=EBE7E4&labelColor=252D27" alt="YouTube" />
-  <img src="https://img.shields.io/badge/Netflix-141915?style=for-the-badge&logo=netflix&logoColor=EBE7E4&labelColor=252D27" alt="Netflix" />
-  <img src="https://img.shields.io/badge/Steam-141915?style=for-the-badge&logo=steam&logoColor=7BA276&labelColor=252D27" alt="Steam" />
+  <img src="https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=F2F4F8&labelColor=14171D" alt="Spotify" />
+  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=F2F4F8&labelColor=14171D" alt="YouTube" />
+  <img src="https://img.shields.io/badge/Netflix-E50914?style=for-the-badge&logo=netflix&logoColor=F2F4F8&labelColor=14171D" alt="Netflix" />
+  <img src="https://img.shields.io/badge/Steam-1B2838?style=for-the-badge&logo=steam&logoColor=F2F4F8&labelColor=14171D" alt="Steam" />
 </div>
 
 <br/>
