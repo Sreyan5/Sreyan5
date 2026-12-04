@@ -156,26 +156,17 @@
   </div>
 -->
 
-<!--
-  ═══════════════════════════════════════════════════════════════════════════
-  OPTIONAL SELF-HOSTED UPGRADE (3D Isometric Calendar, Coding Habits & Snake)
-  Once you add your METRICS_TOKEN secret and run the two workflows inside
-  `.github/workflows/` (see SETUP_GUIDE.md), uncomment the block below to
-  render 100%-uptime self-hosted metrics just like the reference dashboard:
-
-  <div align="center">
-    <img src="./assets/metrics-habits.svg" alt="Coding Habits and Language Activity" width="100%" />
-    <br/>
-    <img src="./assets/metrics-isocalendar.svg" alt="3D Isometric Contribution Calendar" width="100%" />
-    <br/>
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sreyan5/Sreyan5/output/github-snake-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sreyan5/Sreyan5/output/github-snake.svg" />
-      <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Sreyan5/Sreyan5/output/github-snake-dark.svg" width="100%" />
-    </picture>
-  </div>
-  ═══════════════════════════════════════════════════════════════════════════
--->
+<div align="center">
+  <img src="./assets/metrics-habits.svg" alt="Coding Habits and Language Activity" width="100%" />
+  <br/>
+  <img src="./assets/metrics-isocalendar.svg" alt="3D Isometric Contribution Calendar" width="100%" />
+  <br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sreyan5/Sreyan5/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sreyan5/Sreyan5/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Sreyan5/Sreyan5/output/github-snake-dark.svg" width="100%" />
+  </picture>
+</div>
 
 <br/>
 
