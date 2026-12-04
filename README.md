@@ -25,10 +25,10 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/role-nexhire.svg" alt="Founder at NexHire" height="32" />&nbsp;
-  <img src="./assets/role-gsa.svg" alt="Google Student Ambassador" height="32" />&nbsp;
-  <img src="./assets/role-gdg.svg" alt="GDG on Campus BBIT" height="32" />&nbsp;
-  <img src="./assets/role-kukufm.svg" alt="Former Video Editor at Kuku FM" height="32" />
+  <img src="./assets/role-nexhire.svg?v=2" alt="Founder at NexHire" height="38" />&nbsp;
+  <img src="./assets/role-gsa.svg?v=2" alt="Google Student Ambassador" height="38" />&nbsp;
+  <img src="./assets/role-gdg.svg?v=2" alt="GDG on Campus BBIT" height="38" />&nbsp;
+  <img src="./assets/role-kukufm.svg?v=2" alt="Former Video Editor at Kuku FM" height="38" />
 </div>
 
 <br/>
