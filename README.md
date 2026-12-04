@@ -239,6 +239,24 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sreyan5&bg_color=0D0D0D&color=97BE91&line=7BA276&point=EBE7E4&area=true&area_color=7BA276&border_color=252D27&radius=12" alt="Sreyan5 Contribution Activity Graph" width="96%" />
 </div>
 
+<br/>
+
+<div align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy" target="_blank">
+    <img src="https://github-profile-trophy.vercel.app/?username=Sreyan5&theme=onedark&no-bg=true&margin-w=12&margin-h=10&column=6" alt="Sreyan5 GitHub Trophies" />
+  </a>
+</div>
+
+<!--
+  OPTIONAL LEETCODE / DSA STATS CARD:
+  Replace YOUR_LEETCODE_USERNAME with your LeetCode handle and uncomment:
+
+  <br/>
+  <div align="center">
+    <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats" />
+  </div>
+-->
+
 <!--
   ═══════════════════════════════════════════════════════════════════════════
   OPTIONAL SELF-HOSTED UPGRADE (3D Isometric Calendar, Coding Habits & Snake)
@@ -259,6 +277,24 @@
   </div>
   ═══════════════════════════════════════════════════════════════════════════
 -->
+
+<br/>
+
+<div align="center">
+  <img src="./assets/section-divider.svg" alt="" width="100%" />
+</div>
+
+<br/>
+
+<!-- ═══════════════════════ DOWNTIME & CREATIVE FUEL ═══════════════════════ -->
+<h3>◈ Downtime &amp; Creative Fuel</h3>
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Spotify-141915?style=for-the-badge&logo=spotify&logoColor=7BA276&labelColor=252D27" alt="Spotify" />
+  <img src="https://img.shields.io/badge/YouTube-141915?style=for-the-badge&logo=youtube&logoColor=EBE7E4&labelColor=252D27" alt="YouTube" />
+  <img src="https://img.shields.io/badge/Netflix-141915?style=for-the-badge&logo=netflix&logoColor=EBE7E4&labelColor=252D27" alt="Netflix" />
+  <img src="https://img.shields.io/badge/Steam-141915?style=for-the-badge&logo=steam&logoColor=7BA276&labelColor=252D27" alt="Steam" />
+</div>
 
 <br/>
 
