@@ -263,10 +263,10 @@
 <h3>◈ Downtime &amp; Creative Fuel</h3>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=F2F4F8&labelColor=14171D" alt="Spotify" />
-  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=F2F4F8&labelColor=14171D" alt="YouTube" />
-  <img src="https://img.shields.io/badge/Netflix-E50914?style=for-the-badge&logo=netflix&logoColor=F2F4F8&labelColor=14171D" alt="Netflix" />
-  <img src="https://img.shields.io/badge/Steam-1B2838?style=for-the-badge&logo=steam&logoColor=F2F4F8&labelColor=14171D" alt="Steam" />
+  <img src="./assets/icon-spotify.svg" alt="Spotify" width="56" height="56" />&nbsp;&nbsp;
+  <img src="./assets/icon-youtube.svg" alt="YouTube" width="56" height="56" />&nbsp;&nbsp;
+  <img src="./assets/icon-netflix.svg" alt="Netflix" width="56" height="56" />&nbsp;&nbsp;
+  <img src="./assets/icon-steam.svg" alt="Steam" width="56" height="56" />
 </div>
 
 <br/>
