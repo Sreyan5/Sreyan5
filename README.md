@@ -217,34 +217,7 @@
 <h3>◈ GitHub Telemetry &amp; Activity</h3>
 
 <div align="center">
-  <table>
-    <tr>
-      <td align="center" valign="middle">
-        <img src="https://github-readme-stats.vercel.app/api?username=Sreyan5&show_icons=true&bg_color=0D0D0D&border_color=252D27&title_color=EBE7E4&icon_color=7BA276&text_color=B8C2BA&ring_color=7BA276&border_radius=12" alt="Sreyan5 GitHub Stats" height="175" />
-      </td>
-      <td align="center" valign="middle">
-        <img src="https://streak-stats.demolab.com/?user=Sreyan5&background=0D0D0D&border=252D27&stroke=252D27&ring=7BA276&fire=7BA276&currStreakLabel=EBE7E4&sideLabels=B8C2BA&currStreakNum=EBE7E4&sideNums=EBE7E4&dates=8A968D&border_radius=12" alt="Sreyan5 Contribution Streak" height="175" />
-      </td>
-    </tr>
-  </table>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sreyan5&layout=compact&langs_count=8&bg_color=0D0D0D&border_color=252D27&title_color=EBE7E4&text_color=B8C2BA&border_radius=12" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sreyan5&bg_color=0D0D0D&color=97BE91&line=7BA276&point=EBE7E4&area=true&area_color=7BA276&border_color=252D27&radius=12" alt="Sreyan5 Contribution Activity Graph" width="96%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy" target="_blank">
-    <img src="https://github-profile-trophy.vercel.app/?username=Sreyan5&theme=onedark&no-bg=true&margin-w=12&margin-h=10&column=6" alt="Sreyan5 GitHub Trophies" />
-  </a>
+  <img src="https://streak-stats.demolab.com/?user=Sreyan5&background=0D0D0D&border=252D27&stroke=252D27&ring=7BA276&fire=7BA276&currStreakLabel=EBE7E4&sideLabels=B8C2BA&currStreakNum=EBE7E4&sideNums=EBE7E4&dates=8A968D&border_radius=12" alt="Sreyan5 Contribution Streak" />
 </div>
 
 <!--
