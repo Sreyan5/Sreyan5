@@ -108,9 +108,9 @@
     <tr>
       <td align="center" valign="top">
         <br/>
-        <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,tailwind,flutter,py&perline=4&theme=dark" alt="Engineering Stack" />
+        <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,nodejs,py,java,c&perline=3&theme=dark" alt="Languages and Frameworks" />
         <br/><br/>
-        <sub>Full-Stack Web · Cross-Platform Mobile · REST APIs</sub>
+        <sub>HTML · CSS · JS · React · Next.js · Python · Java · C</sub>
         <br/><br/>
       </td>
       <td align="center" valign="top">
