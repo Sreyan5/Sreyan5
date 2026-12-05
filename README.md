@@ -124,9 +124,13 @@
       </td>
       <td align="center" valign="top">
         <br/>
-        <img src="https://skillicons.dev/icons?i=cpp,java,git,github,vscode,firebase,gcp,cloudflare,vercel,linux&perline=4&theme=dark" alt="DSA, Cloud and Dev Environment" />
+        <img src="https://skillicons.dev/icons?i=replit,github,vscode,gcp&perline=4&theme=dark" alt="Replit, GitHub, VS Code, Google Cloud" />
+        <br/>
+        <img src="https://skillicons.dev/icons?i=cloudflare,vercel,pycharm,git&perline=4&theme=dark" alt="Cloudflare, Vercel, PyCharm, Git" />
+        <br/>
+        <img src="./assets/icon-antigravity.svg" alt="Antigravity" width="48" height="48" />&nbsp;<img src="./assets/icon-canva.svg" alt="Canva" width="48" height="48" />
         <br/><br/>
-        <sub>Data Structures &amp; Algorithms · Cloud Edge · Git Workflows</sub>
+        <sub>Replit · GitHub · VS Code · GCP · Cloudflare · Vercel · Antigravity · PyCharm · Canva · Git</sub>
         <br/><br/>
       </td>
     </tr>
