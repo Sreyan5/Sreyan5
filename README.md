@@ -156,9 +156,9 @@
   </div>
 -->
 
+<br/>
+
 <div align="center">
-  <img src="./assets/metrics-isocalendar.svg" alt="3D Isometric Contribution Calendar" width="100%" />
-  <br/>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sreyan5/Sreyan5/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sreyan5/Sreyan5/output/github-snake.svg" />
