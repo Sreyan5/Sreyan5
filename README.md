@@ -157,8 +157,6 @@
 -->
 
 <div align="center">
-  <img src="./assets/metrics-habits.svg" alt="Coding Habits and Language Activity" width="100%" />
-  <br/>
   <img src="./assets/metrics-isocalendar.svg" alt="3D Isometric Contribution Calendar" width="100%" />
   <br/>
   <picture>
