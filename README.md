@@ -162,12 +162,3 @@
   <img src="./assets/section-divider.svg?v=2" alt="" width="100%" />
 </div>
 
-<br/>
-
-<!-- ═══════════════════════ BRAND FOOTER (OPTION C) ═══════════════════════ -->
-<div align="center">
-  <a href="https://sreyan.pages.dev/" target="_blank">
-    <img src="./assets/footer-banner.svg?v=2" alt="Sreyan Mandal — SM. Brand Footer" width="100%" />
-  </a>
-</div>
-
