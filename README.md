@@ -176,24 +176,6 @@
 
 <br/>
 
-<!-- ═══════════════════════ DOWNTIME & CREATIVE FUEL ═══════════════════════ -->
-<h3>◈ Downtime &amp; Creative Fuel</h3>
-
-<div align="center">
-  <img src="./assets/icon-spotify.svg" alt="Spotify" width="56" height="56" />&nbsp;&nbsp;
-  <img src="./assets/icon-youtube.svg" alt="YouTube" width="56" height="56" />&nbsp;&nbsp;
-  <img src="./assets/icon-netflix.svg" alt="Netflix" width="56" height="56" />&nbsp;&nbsp;
-  <img src="./assets/icon-steam.svg" alt="Steam" width="56" height="56" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./assets/section-divider.svg?v=2" alt="" width="100%" />
-</div>
-
-<br/>
-
 <!-- ═══════════════════════ BRAND FOOTER (OPTION C) ═══════════════════════ -->
 <div align="center">
   <a href="https://sreyan.pages.dev/" target="_blank">
