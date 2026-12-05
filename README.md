@@ -115,9 +115,11 @@
       </td>
       <td align="center" valign="top">
         <br/>
-        <img src="https://skillicons.dev/icons?i=figma,pr,ae,ps,ai&perline=3&theme=dark" alt="Design and Video Editing Suite" />
+        <img src="https://skillicons.dev/icons?i=figma,pr,ae&perline=3&theme=dark" alt="Figma, Premiere Pro, After Effects" />
+        <br/>
+        <img src="https://skillicons.dev/icons?i=ps,ai&perline=2&theme=dark" alt="Photoshop, Illustrator" />&nbsp;<img src="./assets/icon-filmora.svg" alt="Filmora" width="48" height="48" />
         <br/><br/>
-        <sub>UI/UX Systems · Graphic Design · Premiere Pro &amp; Motion Reels</sub>
+        <sub>Figma · Premiere Pro · After Effects · Photoshop · Illustrator · Filmora</sub>
         <br/><br/>
       </td>
       <td align="center" valign="top">
