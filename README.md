@@ -99,9 +99,9 @@
 <table>
   <thead>
     <tr>
-      <th width="34%" align="center">Core Engineering &amp; Apps</th>
+      <th width="34%" align="center">Languages &amp; Frameworks</th>
       <th width="33%" align="center">Design &amp; Motion Suite</th>
-      <th width="33%" align="center">DSA, Cloud &amp; Tooling</th>
+      <th width="33%" align="center">Cloud, IDEs &amp; Tooling</th>
     </tr>
   </thead>
   <tbody>
